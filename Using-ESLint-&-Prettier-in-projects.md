@@ -61,7 +61,8 @@ Go to your frontend folder, in our case it should be named client. Inside that f
   4. Does your project use TypeScript? --> No.
   5. Where does your code run? --> Browser.
   6. What format do you want your config file to be in? --> JSON.
-  7. Would you like to install the necessary dependencies? --> Yes.
+  7. Would you like to install the necessary dependencies? --> Yes.  
+
 After that your .eslintrc.json for react will be created. Match the JSON with the given code:
 ```
 {
