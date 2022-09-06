@@ -1,2 +1,2 @@
 ## Developers Guide
-  * [Using ESLint & Prettier in projects](https://github.com/Bioforge/.github/wiki/Using-ESLint-&-Prettier-in-projects) 
+  * [Code Formatters & Linters](https://github.com/Bioforge/.github/wiki/Code-Formatters-&-Linters) 
