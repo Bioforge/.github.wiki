@@ -33,7 +33,16 @@ Save all the settings and the .prettierrc.json file then try to save your code t
 ## How to setup ESLint in your project?
 If your project has both frontend and backend then you need to initialize the ESLint file differently for each of them. First install the ESLint extension from VS Code extension section. Then install eslint package as dev dependency using `npm install -D eslint`.
 ### How to setup ESLint for backend(Node.js)?
-Create a .eslintrc.json file inside your backend folder, where your package.json file is in. In our case it should be in the root folder. Then paste the following lines of code in the .eslintrc.json file:
+First in your root terminal execute `npm init @eslint/config` command. Then from there select the options in order as given below:
+  1. How would you like to use ESLint? --> To check syntax and find problems.
+  2. What type of modules does your project use? --> Commonjs.
+  3. Which framework does your project use? --> None of the above.
+  4. Does your project use TypeScript? --> No.
+  5. Where does your code run? --> Node.
+  6. What format do you want your config file to be in? --> JSON.
+  7. Would you like to install the necessary dependencies? --> Yes.
+
+It will create a .eslintrc.json file inside your backend folder, where your package.json file is in. In our case it should be in the root folder. Then paste the following lines of code in the .eslintrc.json file:
 ```
 {
     "env": {
